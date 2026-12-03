@@ -18,7 +18,7 @@
 
 Profesional en **Análisis y Desarrollo de Software** con trayectoria combinando análisis de datos, automatización con Inteligencia Artificial y Growth Marketing en entornos reales de negocio.
 
-Actualmente lidero la transformación digital de **Clínica Veterinaria Dover**, donde diseño y opero un ecosistema documentado de datos, CRM y agentes de IA: construcción de bases de conocimiento para entrenamiento de agentes conversacionales sobre WhatsApp Business, automatización de flujos comerciales en Kommo CRM, análisis de datos con Python y SQL para toma de decisiones, y estrategia SEO que llevó una página crítica del negocio a un óptimo posicionamiento en Google.
+Actualmente lidero la transformación digital de **Clínica Veterinaria Dover**, donde diseño y opero un ecosistema documentado de datos, CRM y agentes de IA: un **agente conversacional en producción** sobre WhatsApp Business, un bot con enrutador de lenguaje natural en Kommo CRM, un **cruce nocturno automatizado** entre el call center y el CRM para medir costo por paciente, medición con GA4 y Tag Manager, y estrategia SEO que llevó una página crítica del negocio a un óptimo posicionamiento en Google.
 
 Complemento este perfil con experiencia previa como **desarrollador Backend** (APIs REST con Spring Boot, Microsoft Azure, Python) y en gestión de campañas de performance (Meta Ads, Google Ads).
 
@@ -43,13 +43,16 @@ Complemento este perfil con experiencia previa como **desarrollador Backend** (A
 ![Google Ads](https://img.shields.io/badge/Google%20Ads-4285F4?style=flat&logo=googleads&logoColor=white)
 ![Google Analytics](https://img.shields.io/badge/Google%20Analytics-E37400?style=flat&logo=googleanalytics&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat&logo=wordpress&logoColor=white)
+![Kommo](https://img.shields.io/badge/Kommo%20CRM-0E4685?style=flat&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude%20%2F%20API-D97757?style=flat&logo=anthropic&logoColor=white)
+![Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=flat&logo=google&logoColor=white)
 
 </div>
 
 | Área | Herramientas |
 |---|---|
 | **Datos & Análisis** | Python (automatización y análisis de datos) · SQL (MySQL, PostgreSQL) · Modelado y consulta de datos · Extracción y limpieza de datos desde CRM · Excel avanzado |
-| **IA & Automatización** | Diseño de agentes conversacionales para WhatsApp Business · Construcción de bases de conocimiento para IA (Bot Comercial, HUBU) · ChatGPT · Claude · Prompt Engineering · Automatización de flujos comerciales (Kommo Sales Bot) · Evaluación de n8n |
+| **IA & Automatización** | Diseño y operación de agentes conversacionales (WhatsApp, Instagram, Facebook) · Bases de conocimiento y baterías de pruebas de regresión para agentes · Claude (incl. evaluación de la API: calidad vs. costo por respuesta) · ChatGPT · Prompt Engineering · Automatización de flujos comerciales (Kommo Salesbot) · Google Apps Script · Evaluación de n8n |
 | **Backend & Desarrollo** | Java · JavaScript · Python · Spring Boot · API REST · Microservicios · Git/GitHub · Postman |
 | **Cloud** | Microsoft Azure (cómputo, almacenamiento y servicios de IA) |
 | **CRM & Marketing Automation** | Kommo CRM · HubSpot · QVET · WhatsApp Business API |
@@ -60,17 +63,19 @@ Complemento este perfil con experiencia previa como **desarrollador Backend** (A
 ## 💼 Experiencia profesional
 
 ### Líder de Marketing Digital y Desarrollo (Datos, IA y Automatización) — Clínica Veterinaria Dover
-*Mayo 2026 – Actualidad · Bogotá D.C. · Híbrido*
+*Abril 2026 – Actualidad · Bogotá D.C. · Híbrido*
 
-- **Sistema Documental Vivo:** diseño y lidero la construcción de una base documental estructurada en más de 100 capítulos (auditorías, KPIs, SOPs, roadmaps y estrategias), utilizada como fuente única de verdad del negocio y como base de entrenamiento para agentes de IA propios.
-- **Bases de conocimiento para agentes de IA:** extraje, limpié y clasifiqué conversaciones reales de WhatsApp Business y Kommo CRM para construir bases de conocimiento (Bot Comercial Dover, HUBU), mapeando más de 18 intenciones de usuario, objeciones reales, variables clave y flujos conversacionales completos.
-- **Automatización conversacional:** diseñé y documenté flujos automatizados end-to-end (Sales Bot en Kommo) integrados con WhatsApp Business, cubriendo agendamiento de citas, activación de planes preventivos y escalamiento a asesor humano, con captura estructurada de datos del lead en cada paso.
-- **Análisis de datos y CRM:** realicé auditorías técnicas de Kommo CRM, WhatsApp Business, Meta Ads y Google Ads para identificar brechas de adopción y trazabilidad comercial; propuse un modelo de atribución que conecta cada lead desde el primer contacto hasta la conversión en paciente.
+- **Sistema Documental Vivo:** diseño y mantengo una base documental versionada en GitHub (decisiones, pauta, CRM, agentes, web, reputación, cronología y pendientes) como fuente única de verdad del negocio y base de contexto para agentes de IA. En diciembre de 2026 la consolidé de 167 archivos a 8 documentos temáticos más un archivo histórico, con reglas explícitas de seguridad para un repositorio público.
+- **Agente de IA en producción (desde nov-2026):** construí la base de conocimiento (135 conversaciones reales anonimizadas, 25 categorías), las reglas de oro y la regla única de urgencias de un agente de atención en WhatsApp con alcance acotado y traspaso con etiqueta de motivo; lo evalúo con lectura de conversaciones reales y KPIs (0 datos inventados y 0 dosis en 38 conversaciones revisadas; mediana de primera respuesta humana en horario de 16 min).
+- **Bot conversacional con enrutador de lenguaje natural (Kommo):** rediseñé un bot de 130+ pasos para interpretar texto libre mediante un enrutador de palabras clave, respetando los límites de caracteres de Meta, con etiquetado de lo no entendido para mejora continua y plan de migración a agente de IA con 20 pruebas críticas.
+- **Cruce nocturno Call center ↔ Kommo (Apps Script / Python):** automatización que cruza resultados del call center con los leads del CRM por teléfono, mueve etapas y carga ventas con reglas de seguridad (simulación primero, solo avanza, validación de canal), para calcular costo por paciente de cada campaña.
+- **Medición y atribución:** auditorías de Kommo, WhatsApp Business, Meta Ads y Google Ads; implementación de eventos clave en GA4, etiquetas en Tag Manager y un estándar de UTM; hallazgo de que las "conversiones" de la plataforma publicitaria no equivalían a pacientes, y trazabilidad completa del lead hasta la cita.
+- **Evaluación de IA generativa vía API:** prototipo comparativo (20 casos, dos modelos de Claude) de calidad de respuesta y costo frente al agente del CRM, para decisión de gerencia.
 - **SEO — de la página 5 a la posición #1:** lideré el diagnóstico y la estrategia SEO de la página de Urgencias Veterinarias 24/7 (auditoría de H1, +39 imágenes sin ALT, ausencia de FAQs/schema), y ejecuté el rediseño de contenido (~3.000 palabras, schema FAQPage, optimización técnica), logrando posicionarla en el puesto #1 de Google para sus principales búsquedas de alta intención y reduciendo la dependencia de pauta paga.
 - **WordPress y sitio institucional:** administré y optimicé dover.com.co (WordPress, Elementor, WooCommerce, WPCode), implementando un sistema de contacto por WhatsApp segmentado por sede y servicio en más de 40 URLs.
 - **Meta Ads & Google Ads:** administré y optimicé campañas con seguimiento de CPL, CTR, CPA y ROAS, con informes ejecutivos mensuales de recomendaciones basadas en datos.
 - **Reputación y SEO local:** gestioné y optimicé Google Business Profile (más de 1.500 reseñas, 4,3★), consolidando la presencia local como uno de los activos digitales más rentables del negocio.
-- **Estrategias de producto digital:** diseñé la estrategia digital del Pet Center (e-commerce en WooCommerce) y del Plan Dover (producto de fidelización recurrente), integrando campañas, CRM y WhatsApp en un embudo medible.
+- **Estrategias de producto digital:** diseñé la estrategia digital de la Tienda de Mascotas (catálogo en WooCommerce y canal de comercio electrónico de terceros) y del Plan Dover (producto de fidelización recurrente), integrando campañas, CRM y WhatsApp en un embudo medible.
 - **Gestión documental:** organicé la documentación y colaboración del área mediante Microsoft SharePoint, consolidando accesos y gobernanza de activos digitales críticos.
 
 ### Desarrollador de Software — Thomas Processing & Systems (TPS)
@@ -95,13 +100,13 @@ Complemento este perfil con experiencia previa como **desarrollador Backend** (A
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [**clinica-dover-sistema-documental-vivo**](https://github.com/JonnathanSegura/clinica-dover-sistema-documental-vivo) | Arquitectura de conocimiento de negocio (+100 capítulos) que integra auditoría, CRM, marketing y automatización como fuente de entrenamiento para IA | Documentación técnica |
+| [**clinica-dover-sistema-documental-vivo**](https://github.com/JonnathanSegura/clinica-dover-sistema-documental-vivo) | Memoria institucional de un ecosistema digital real: decisiones, pauta, CRM, agentes de IA, web y reputación, con trazabilidad anuncio → cita → factura y el código del cruce nocturno Call center ↔ Kommo (`scripts/`) | Documentación técnica, Google Apps Script, Python |
 | [**marketing-campaign-analyzer**](https://github.com/JonnathanSegura/marketing-campaign-analyzer) | Automatiza el cálculo de CTR/CPC/CPA/tasa de conversión y genera reportes comparativos de campañas Google Ads / Meta Ads a partir de CSV | Python, pytest |
 | [**spring-boot-leads-api**](https://github.com/JonnathanSegura/spring-boot-leads-api) | API REST de gestión de leads comerciales: funnel de estados, resumen agregado de conversión | Java, Spring Boot, JPA |
 
 **Otros proyectos profesionales (no públicos en GitHub):**
 
-- **Base de conocimiento para agente de IA en WhatsApp (HUBU / Bot Comercial):** estructuración de datos conversacionales reales para entrenar un agente de IA capaz de atender, clasificar y escalar consultas de clientes.
+- **Agente de IA de atención en WhatsApp (en producción):** estructuración de datos conversacionales reales, reglas, pruebas y KPIs para un agente capaz de atender, clasificar y escalar consultas de clientes (ver el caso en el repositorio Dover).
 - **Estrategia SEO Urgencias Veterinarias 24/7:** de la página 5 a la posición #1 en Google mediante auditoría técnica, rediseño de contenido y optimización on-page.
 
 ## 🎓 Formación académica
